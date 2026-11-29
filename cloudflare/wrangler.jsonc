@@ -1,0 +1,14 @@
+{
+  "name": "anwar-site-edge",
+  "main": "edge.mjs",
+  "compatibility_date": "2026-11-29",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "http://anwar.bd/*", "zone_name": "anwar.bd" },
+    { "pattern": "https://anwar.bd/events/*", "zone_name": "anwar.bd" }
+  ],
+  "observability": {
+    "logs": { "enabled": true, "invocation_logs": false, "head_sampling_rate": 1 }
+  }
+}
