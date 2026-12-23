@@ -1,0 +1,15 @@
+{
+  // Serves this branch at anwar.bd/v1. The homepage Worker is separate and untouched.
+  "name": "portfolio-v1-site-anwar-bd",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "https://anwar.bd/v1", "zone_name": "anwar.bd" },
+    { "pattern": "https://anwar.bd/v1/*", "zone_name": "anwar.bd" }
+  ],
+  "assets": {
+    "directory": "../.stage",
+    "html_handling": "auto-trailing-slash"
+  }
+}

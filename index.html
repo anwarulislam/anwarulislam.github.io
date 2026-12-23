@@ -2,259 +2,287 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore Anwarul Islam’s work as a product engineer in Dhaka, including Bolo for desktop voice dictation, Nearo for Android and Mac, and ImagineArt Workflows.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Anwarul Islam — Product Engineer in Dhaka, Bangladesh</title>
+<meta name="description" content="Anwarul Islam is a product engineer in Dhaka. Rewind through eight years of work: Hoppscotch, ImagineArt Workflows, OpenCut, Nearo, Bolo, Ruler for Raycast and 10 Minute School.">
 <link rel="canonical" href="https://anwar.bd/">
+<meta name="theme-color" content="#14161b">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Anwarul Islam — Product Engineer in Dhaka, Bangladesh">
-<meta property="og:description" content="Selected engineering work, including Bolo desktop dictation, Nearo for Android and Mac, and ImagineArt Workflows.">
-<meta property="og:url" content="https://anwar.bd/">
+<meta property="og:description" content="Eight years of work on one timeline. Drag the playhead to rewind.">
+<meta property="og:url" content="https://anwar.bd/v1/">
 <meta property="og:image" content="https://assets.anwar.bd/portfolio/social.6d365e92df7eb81d.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Anwarul Islam’s product engineering portfolio">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "url": "https://anwar.bd/",
-  "mainEntity": {
-    "@type": "Person", "@id": "https://anwar.bd/#anwar", "name": "Anwarul Islam",
-    "jobTitle": "Product Engineer", "url": "https://anwar.bd/",
-    "sameAs": ["https://github.com/anwarulislam", "https://www.linkedin.com/in/anwaarulislaam/"]
-  },
-  "mentions": {"@type": "SoftwareApplication", "@id": "https://anwar.bd/bolo/#app", "name": "Bolo", "url": "https://anwar.bd/bolo/"}
-}
-</script>
 <link rel="icon" href="./assets/initials.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./portfolio.css">
-<link rel="stylesheet" href="./initials.css">
-<script defer src="./portfolio.js"></script>
-<script defer src="./initials.js"></script>
+<link rel="preload" href="./assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&amp;display=swap">
+<link rel="stylesheet" href="./site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script defer src="./site.js"></script>
+<script defer src="./demos.js"></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header wrap">
-  <a class="brand" href="#top" aria-label="Anwarul Islam, home"><span class="brand-mark" aria-hidden="true">A<span>I</span></span><span>Anwarul Islam</span></a>
-  <nav aria-label="Main"><a href="#work">Work</a><a href="#resume">Résumé</a><a class="nav-contact" href="https://www.linkedin.com/in/anwaarulislaam/" ping="/events/contact">Contact ↗</a></nav>
+<a class="skip" href="#hoppscotch">Skip to the work</a>
+
+<header class="top">
+  <a href="#top" class="top-name">Anwarul Islam</a>
+  <nav aria-label="Main">
+    <a href="#stack">Stack</a>
+    <a href="#resume">Résumé</a>
+    <a href="https://www.linkedin.com/in/anwaarulislaam/" ping="/events/contact">Contact</a>
+  </nav>
 </header>
-<main id="main">
-<section class="hero wrap" id="top" aria-labelledby="hero-title">
-<div>
-  <p class="eyebrow">Product engineer <span>/</span> Dhaka, BD</p>
-  <h1 id="hero-title">I build tools<br>people <em>build with.</em></h1>
-  <p class="lede">I’m Anwarul Islam, a product engineer building AI products for creative work. At <a href="#imagineart">ImagineArt</a>, I built the frontend for a canvas where creators connect image and video generation steps.</p>
-  <div class="actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button" href="./assets/anwarul-islam-resume.pdf" download>Download résumé</a></div>
-</div>
-<figure class="initials" id="initials">
-  <div class="initials-art" aria-hidden="true"><span>AI</span></div>
-  <figcaption><label for="initials-axis">Initials to full name</label>
-    <input id="initials-axis" type="range" min="0" max="100" value="0" aria-valuetext="Initials, AI">
-    <button type="button" class="initials-toggle" aria-label="Reveal full name">↗</button>
-  </figcaption>
-</figure>
-</section>
-<section id="work" class="work wrap" aria-labelledby="work-title">
-  <header class="section-head"><h2 id="work-title">Work experience</h2><a href="#open-source">Open-source stories ↓</a></header>
-  <article class="role" id="hoppscotch">
-    <header><h3>Hoppscotch</h3><dl><dt>Product Engineer</dt><dd>Mar 2022 – Present</dd></dl></header>
-    <div class="role-story"><p>I consolidated workspace sync for collections, environments, request history, and settings into a shared layer for the web and desktop clients. I also refactored the real-time API workspace and added authentication helper tests.</p>
-      <div class="links"><a href="https://github.com/hoppscotch/hoppscotch/pull/6334">Workspace sync</a><a href="https://github.com/hoppscotch/hoppscotch/pull/2228">Real-time refactor</a><a href="https://github.com/hoppscotch/hoppscotch/pull/5211">Unit tests</a></div>
-    </div>
-  </article>
-  <article class="role" id="imagineart">
-    <header><h3>ImagineArt</h3><dl><dt>Senior Frontend Engineer</dt><dd>Jul 2025 – Sep 2026</dd></dl></header>
-    <div class="role-story"><p>I built the frontend for ImagineArt Workflows, a node-based editor for generative images and video. I implemented AI resize and relight nodes, alongside crop controls, video trimming, and a keyboard-first command palette for adding the next step to a workflow.</p>
-      <details class="engineering-notes" id="workflow-editor"><summary>Inside the workflow editor</summary>
-        <p>A creator can resize an image, change the lighting, and use the result in another step on the same canvas. I built these editing nodes with React, TypeScript, and React Flow. For video, I added controls to trim a clip and extract a single frame.</p>
-        <p>Adding a step also needed to work from the keyboard. I built a command palette with fuzzy search so a creator could type part of a node or preset name and insert it into the workflow.</p>
-      </details>
-      <div class="links"><a href="https://www.imagine.art/workflow">Explore ImagineArt Workflows</a></div>
-    </div>
-  </article>
-  <article class="role" id="school">
-    <header><h3>10 Minute School</h3><dl><dt>Frontend Engineering Consultant</dt><dd>Mar 2022 – May 2024</dd><dt>Software Engineer</dt><dd>Apr 2018 – Mar 2022</dd></dl></header>
-    <div class="role-story"><p>I led the move from WordPress to Angular and built tools students used during lessons, including live-class comments and interactive SmartBooks. After my full-time role, I stayed on to advise the frontend team.</p>
-      <details class="engineering-notes"><summary>Engineering notes</summary><p>I split the Angular app into lazy-loaded routes, added PWA support, and built server-rendered pages with Angular Universal and Next.js. When a student finished a course, a Node.js service I built with Puppeteer generated their PDF certificate.</p><p>As a consultant, I advised the team on frontend architecture, rendering performance, and component reuse.</p></details>
-      <div class="links"><a href="https://10minuteschool.com/">Visit 10 Minute School ↗</a></div>
-    </div>
-  </article>
-</section>
-<section id="open-source" class="work wrap" aria-labelledby="open-source-title">
-  <header class="section-head"><h2 id="open-source-title">Open-source stories</h2><a href="/cli-uploader/">cli-uploader · Video publishing from the terminal ↗</a></header>
-  <div class="cards">
-  <article class="card" id="raycast"><div class="work-print" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="card-copy"><p class="card-meta">Measuring a screen</p><h3>Raycast</h3><p>I built Ruler so you can magnify the edge of an object on a Mac, measure it in pixels, and copy the result. The extension has 45,000+ installs. The overlay runs in Swift and AppKit. I also contributed selected-text input to Google Gemini, clipboard capture to ScreenOCR, and palette extraction to Color Picker.</p>
-      <div class="links"><a href="https://www.raycast.com/anwarulislam/ruler">Ruler</a><a href="https://www.raycast.com/EvanZhouDev/raycast-gemini">Gemini</a><a href="https://www.raycast.com/huzef44/screenocr">ScreenOCR</a><a href="https://www.raycast.com/thomas/color-picker">Color Picker</a></div>
-    </div>
-  </article>
-  <article class="card" id="opencut"><div class="work-print" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="card-copy"><p class="card-meta">Editing a timeline</p><h3>OpenCut</h3><p>When you drag a clip, its edge should land exactly on the playhead or the clip beside it. I built that snapping behavior and ripple editing for OpenCut’s browser editor. Both changes merged into staging. Track-label scroll sync and timeline resizing merged into main.</p>
-      <div class="links"><a href="https://github.com/OpenCut-app/OpenCut/pull/266">Snapping</a><a href="https://github.com/OpenCut-app/OpenCut/pull/279">Ripple editing</a><a href="https://github.com/OpenCut-app/OpenCut/pull/188">Timeline UX</a><a href="https://opencut.app/contributors">Contributor roster</a></div>
-    </div>
-  </article>
-  <article class="card" id="flameshot"><div class="work-print" aria-hidden="true"><i></i><i></i></div>
-    <div class="card-copy"><p class="card-meta">Finding a setting</p><h3>Flameshot</h3><p>In Flameshot’s C++ and Qt settings window, General wasn’t the first tab. I moved it to the front so people opening settings would see the general preferences first.</p>
-      <div class="links"><a href="https://github.com/flameshot-org/flameshot/pull/3655">See the merged change ↗</a></div>
-    </div>
-  </article>
+
+<main>
+<section class="hero" id="top" data-from="now" data-to="now" data-view="2018-01-15,2027-03-20">
+  <h1 class="name" id="name" aria-label="Anwarul Islam">
+    <span class="name-clip name-a" aria-hidden="true"><span>Anwarul</span></span>
+    <span class="name-clip name-b" aria-hidden="true"><span>Islam</span></span>
+    <button class="cut" type="button" role="slider" aria-label="Cut between first and last name" aria-valuemin="0" aria-valuemax="100" aria-valuenow="58"></button>
+  </h1>
+  <div class="hero-copy">
+    <p class="claim">I build tools people build with.</p>
+    <p class="hero-body">I’m a product engineer in Dhaka. I work on <a href="#hoppscotch">Hoppscotch</a>, and I built the canvas editor behind <a href="#imagineart">ImagineArt Workflows</a>. My own apps connect <a href="#nearo">Android phones to Macs</a> and <a href="#bolo">type what you say</a>.</p>
+    <p class="hero-body open">I’m open to remote engineering roles and select contract projects. <a href="https://www.linkedin.com/in/anwaarulislaam/" ping="/events/contact">Message me on LinkedIn</a></p>
   </div>
 </section>
-<section id="nearo" class="work wrap" aria-labelledby="nearo-title">
-  <header class="section-head"><h2 id="nearo-title">Nearo</h2></header>
-  <div class="project-feature">
+
+<section class="work" id="hoppscotch" style="--clip:var(--mint)" data-from="now" data-to="2026-12-19" data-view="2021-10-01,2027-03-20">
+  <h2 class="fit"><span>Hoppscotch</span></h2>
+  <div class="grid">
+    <div class="copy">
+      <p class="when">Product Engineer, March 2022 to now</p>
+      <p>Hoppscotch is an open-source API client with 81,000 stars on GitHub. I brought its web and desktop apps onto one sync layer, so collections, environments, history and settings no longer have two implementations.</p>
+      <p>Before that I took the real-time client apart. Four protocols had their connection code tangled up with the interface. Now the interface stays put and the protocol underneath can change.</p>
+      <ul class="links">
+        <li><a href="https://github.com/hoppscotch/hoppscotch/pull/6334">Workspace sync, 2026</a></li>
+        <li><a href="https://github.com/hoppscotch/hoppscotch/pull/5652">Example responses, 2025</a></li>
+        <li><a href="https://github.com/hoppscotch/hoppscotch/pull/5211">Auth helper tests, 2025</a></li>
+        <li><a href="https://github.com/hoppscotch/hoppscotch/pull/2228">Real-time refactor, 2022</a></li>
+      </ul>
+    </div>
+    <div class="demo wire" id="wire">
+      <fieldset class="seg"><legend class="sr">Protocol</legend>
+        <label><input type="radio" name="proto" value="ws" checked><span>WebSocket</span></label>
+        <label><input type="radio" name="proto" value="sse"><span>SSE</span></label>
+        <label><input type="radio" name="proto" value="io"><span>Socket.IO</span></label>
+        <label><input type="radio" name="proto" value="mqtt"><span>MQTT</span></label>
+      </fieldset>
+      <label class="wire-field"><span>Message from the server</span>
+        <input id="wire-msg" type="text" value="Hello from Dhaka" maxlength="28" autocomplete="off" spellcheck="false"></label>
+      <div class="wire-out"><span>On the wire</span><output id="wire-bytes" for="wire-msg"></output></div>
+      <p class="demo-note" id="wire-note"></p>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="nearo" style="--clip:var(--sky)" data-from="2026-12-18" data-to="2026-11-30" data-view="2026-10-20,2027-01-06">
+  <h2 class="fit"><span>Nearo</span></h2>
+  <div class="grid grid-flip">
+    <div class="copy">
+      <p class="when">My own app, November 2026</p>
+      <p>I built Nearo so I can leave my phone on the desk. Over Wi-Fi I can reply to a text from my Mac, see who’s calling, or pull a photo straight into Finder.</p>
+      <p>It’s a native Mac app in Swift and SwiftUI. The two devices talk directly over the local network.</p>
+      <ul class="links">
+        <li><a href="https://anwar.bd/nearo/">Nearo’s website</a></li>
+        <li><a href="https://anwar.bd/nearo/#demo">Try the demo</a></li>
+        <li><a href="https://github.com/anwarulislam/nearo">Source</a></li>
+      </ul>
+    </div>
+    <div class="shots">
+      <img src="./assets/work/nearo-overview.webp" width="1500" height="1019" alt="Nearo’s Mac window: a paired Pixel phone with its battery, notifications and file transfer controls">
+      <img src="./assets/work/nearo-messages.webp" width="1200" height="815" loading="lazy" alt="A text message conversation from the phone, open in Nearo on the Mac">
+    </div>
+  </div>
+</section>
+
+<section class="work" id="bolo" style="--clip:var(--mango)" data-from="2026-11-29" data-to="2026-11-28" data-view="2026-10-20,2027-01-06">
+  <h2 class="fit"><span>Bolo</span></h2>
+  <div class="grid">
+    <div class="copy">
+      <p class="when">My own app, November 2026</p>
+      <p>I missed ChatGPT’s dictation when I moved to T3 Code, so I built Bolo. I hold a shortcut, speak my prompt, and fix the text in place before I send it.</p>
+      <p>It’s written in Rust and runs on Mac, Windows and Linux.</p>
+      <ul class="links">
+        <li><a href="https://anwar.bd/bolo/">Bolo’s website</a></li>
+        <li><a href="https://github.com/anwarulislam/bolo">Source</a></li>
+      </ul>
+    </div>
+    <div class="demo talk" id="talk">
+      <textarea id="talk-text" aria-label="Text field to dictate into" spellcheck="false" rows="4">Hey, quick note about the timeline: </textarea>
+      <canvas id="talk-wave" height="72" aria-hidden="true"></canvas>
+      <button class="btn" id="talk-btn" type="button">Hold to talk</button>
+      <p class="demo-note" id="talk-note" role="status">Uses sample sentences. Your microphone stays off.</p>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="imagineart" style="--clip:var(--iris)" data-from="2026-09-25" data-to="2025-08-10" data-view="2025-03-01,2027-02-01">
+  <h2 class="fit"><span>ImagineArt</span></h2>
+  <div class="grid grid-stack">
+    <div class="copy copy-row">
+      <div>
+        <p class="when">Senior Frontend Engineer, July 2025 to September 2026</p>
+        <p>I built the frontend for ImagineArt Workflows, a canvas where you wire image and video steps together. It’s React, TypeScript and React Flow, and it had to open instantly with hundreds of nodes on it.</p>
+      </div>
+      <div>
+        <p>The nodes I made include relight, resize, crop, levels and video trim. I also built the command palette, so you can add a step by typing part of its name.</p>
+        <ul class="links"><li><a href="https://www.imagine.art/workflow">ImagineArt Workflows</a></li></ul>
+      </div>
+    </div>
+    <div class="board" id="board">
+      <svg class="wires" aria-hidden="true"><path/><path/><path/></svg>
+      <div class="node" data-node="src" style="--x:2%;--y:8%">
+        <p class="node-name">Image</p>
+        <canvas id="scene-src" width="360" height="360" role="img" aria-label="A red kettle and two glasses of tea in flat light"></canvas>
+      </div>
+      <div class="node" data-node="relight" style="--x:22.5%;--y:36%">
+        <p class="node-name">Relight</p>
+        <div class="pad" id="pad" role="slider" tabindex="0" aria-label="Light position. Use the arrow keys." aria-valuemin="0" aria-valuemax="100" aria-valuenow="22"><i></i></div>
+        <p class="node-hint">Drag the light</p>
+      </div>
+      <div class="node" data-node="resize" style="--x:43%;--y:8%">
+        <p class="node-name">Resize</p>
+        <fieldset class="ratios"><legend class="sr">Aspect ratio</legend>
+          <label><input type="radio" name="ratio" value="1.7778" checked><span>16:9</span></label>
+          <label><input type="radio" name="ratio" value="1"><span>1:1</span></label>
+          <label><input type="radio" name="ratio" value="0.5625"><span>9:16</span></label>
+        </fieldset>
+      </div>
+      <div class="node node-out" data-node="out" style="--x:64%;--y:24%">
+        <p class="node-name">Output</p>
+        <div class="out-frame"><canvas id="scene-out" role="img" aria-label="The same kettle, relit and resized"></canvas></div>
+      </div>
+    </div>
+    <p class="demo-note">A small 3D scene drawn in your browser stands in for the AI models here. <span class="wide-only">Drag the nodes by their names.</span></p>
+  </div>
+</section>
+
+<section class="work" id="opencut" style="--clip:var(--rose)" data-from="2025-07-19" data-to="2025-07-10" data-view="2025-03-01,2026-02-01">
+  <h2 class="fit"><span>OpenCut</span></h2>
+  <div class="grid">
+    <div class="copy">
+      <p class="when">Open-source contributor, July 2025</p>
+      <p>OpenCut is a video editor that runs in the browser, with over 100,000 stars on GitHub. When you drag a clip, its edge should land exactly on the playhead or on the clip beside it. I built that snapping. The timeline at the bottom of this page does it too.</p>
+      <p>I also built ripple editing: cut something out and everything after it closes the gap.</p>
+      <ul class="links">
+        <li><a href="https://github.com/OpenCut-app/OpenCut/pull/266">Snapping</a></li>
+        <li><a href="https://github.com/OpenCut-app/OpenCut/pull/279">Ripple editing</a></li>
+        <li><a href="https://github.com/OpenCut-app/OpenCut/pull/188">Scroll sync and resizing</a></li>
+        <li><a href="https://opencut.app/contributors">Contributors</a></li>
+      </ul>
+    </div>
+    <div class="demo ripple" id="ripple">
+      <p class="ripple-ask">Tighten this sentence. Select a word to cut it.</p>
+      <div class="ripple-track" id="ripple-track"></div>
+      <div class="demo-row">
+        <label class="switch"><input type="checkbox" id="ripple-on" checked><span>Ripple</span></label>
+        <button class="btn btn-quiet" type="button" id="ripple-undo">Undo</button>
+        <p class="demo-note" id="ripple-note" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="ruler" style="--clip:var(--teal)" data-from="2024-06-29" data-to="2023-06-23" data-view="2022-12-01,2025-06-01">
+  <h2 class="fit"><span>Ruler</span></h2>
+  <div class="grid grid-stack">
+    <div class="copy copy-row">
+      <div>
+        <p class="when">Raycast extension, June 2023</p>
+        <p>Ruler measures the distance between two points on your screen, in pixels, with a magnifier so you can hit the exact edge. I wrote the Mac overlay in Swift and AppKit and call it from React and TypeScript.</p>
+      </div>
+      <div>
+        <p>It has been installed 48,000 times. Drag across the number to see how wide that is.</p>
+        <ul class="links"><li><a href="https://www.raycast.com/anwarulislam/ruler">Ruler in the Raycast Store</a></li></ul>
+      </div>
+    </div>
+    <div class="measure" id="measure">
+      <canvas id="measure-canvas" tabindex="0" role="application" aria-label="Measuring demo. Drag to measure, or use the arrow keys to move the end point."></canvas>
+      <output class="sr" id="measure-live" aria-live="polite"></output>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="shorter" style="--clip:var(--steel)" data-from="2023-06-01" data-to="2022-05-01" data-view="2021-06-01,2027-03-20">
+  <h2 class="fit"><span>Shorter clips</span></h2>
+  <ul class="rows">
+    <li><h3><a href="https://anwar.bd/cli-uploader/">cli-uploader</a></h3><p>Publishes video to YouTube, Facebook Pages and Instagram Reels from the terminal, and sends drafts to TikTok. Written in Go.</p><p class="row-when">Dec 2026</p></li>
+    <li><h3><a href="https://github.com/grapedjuice/ytm-rs">ytm-rs</a></h3><p>A YouTube Music desktop player in Rust. I made its Mac mini player <a href="https://github.com/grapedjuice/ytm-rs/pull/869">stay visible on every desktop</a> and <a href="https://github.com/grapedjuice/ytm-rs/pull/746">swipe out of the way</a>.</p><p class="row-when">Dec 2026</p></li>
+    <li><h3><a href="https://github.com/flameshot-org/flameshot/pull/3655">Flameshot</a></h3><p>General wasn’t the first tab in its settings window. Now it is. The app is C++ and Qt.</p><p class="row-when">May 2025</p></li>
+    <li><h3><a href="https://www.codementor.io/@anwarulislam">Codementor</a></h3><p>Mentored more than 300 developers through code and web projects.</p><p class="row-when">Jul 2023 to Dec 2024</p></li>
+    <li><h3><a href="https://www.banglalink.net/en">Banglalink</a></h3><p>Worked on the public website of one of Bangladesh’s largest mobile operators, on contract.</p><p class="row-when">Feb to May 2023</p></li>
+    <li><h3><a href="https://www.raycast.com/anwarulislam">More for Raycast</a></h3><p>Selected-text input for <a href="https://www.raycast.com/EvanZhouDev/raycast-gemini">Google Gemini</a>, clipboard capture for <a href="https://www.raycast.com/huzef44/screenocr">ScreenOCR</a>, and palettes from images in <a href="https://www.raycast.com/thomas/color-picker">Color Picker</a>.</p><p class="row-when">Contributor</p></li>
+  </ul>
+</section>
+
+<section class="work" id="school" style="--clip:var(--tomato)" data-from="2022-03-20" data-to="2018-04-01" data-view="2018-01-15,2024-08-01">
+  <h2 class="fit"><span>10 Minute School</span></h2>
+  <div class="grid grid-stack">
+    <div class="copy copy-row">
+      <div>
+        <p class="when">Software Engineer, April 2018 to March 2022. Consultant until May 2024</p>
+        <p>I started as a back-end intern and ended up leading the move from WordPress to Angular. Along the way I built live-class comments, interactive SmartBooks, and a service that generated a PDF certificate for each student who finished a course.</p>
+      </div>
+      <div>
+        <p>I also built live streaming that served 100,000 students. There are 100,000 dots below, one for each of them.</p>
+        <ul class="links"><li><a href="https://10minuteschool.com/">10 Minute School</a></li></ul>
+      </div>
+    </div>
+    <canvas class="crowd" id="crowd" role="img" aria-label="A field of exactly 100,000 dots"></canvas>
+  </div>
+</section>
+
+<section class="stack" id="stack" data-from="2018-04-01" data-to="now" data-view="2018-01-15,2027-03-20">
+  <h2>What I build with</h2>
+  <div class="techs" id="techs" role="group" aria-label="Technologies"></div>
+  <p class="tech-answer" id="tech-answer" role="status">Pick one to see where I’ve used it. The timeline lights up to match.</p>
+  <p class="stack-rest">Also in regular use: Zustand, Redux, RxJS, TanStack Query, Zod, Tailwind CSS, shadcn/ui, Nuxt, NgRx, Express, NestJS, tRPC, OpenAPI, Vitest, Jest, Playwright, Cypress and Storybook.</p>
+</section>
+
+<section class="end" id="resume" data-from="now" data-to="now" data-view="2018-01-15,2027-03-20">
+  <h2>Take the work with you</h2>
+  <div class="end-grid">
     <div>
-      <h3>Your Android, on your Mac.</h3>
-      <p>I built Nearo so I can leave my phone on the desk. Over Wi-Fi, I can reply to a text from my Mac, see who’s calling, or pull a photo straight into Finder.</p>
-      <div class="actions"><a class="button primary" href="/nearo/">Explore Nearo <span aria-hidden="true">↗</span></a><a class="button" href="/nearo/#demo">Try the demo</a></div>
+      <p>The résumé comes as a PDF for people and as Markdown for everything else.</p>
+      <div class="btns">
+        <a class="btn" href="./assets/anwarul-islam-resume.pdf" download>Download PDF</a>
+        <button class="btn btn-quiet" type="button" data-copy="./assets/resume.md">Copy Markdown</button>
+      </div>
     </div>
-    <img src="/nearo/screenshots/overview.jpg" alt="Nearo’s Mac window showing a paired Android phone and its controls" loading="lazy" width="1800" height="1223">
-  </div>
-</section>
-<section id="bolo" class="work wrap" aria-labelledby="bolo-title">
-  <header class="section-head"><h2 id="bolo-title">Bolo</h2></header>
-  <div class="project-feature bolo-feature">
     <div>
-      <h3>Dictation at your cursor.</h3>
-      <p>I missed ChatGPT’s dictation when I moved to T3 Code, so I built Bolo. I hold a shortcut, speak my prompt, and edit the transcript right in the app before sending it. It works on Mac, Windows and Linux.</p>
-      <div class="actions"><a class="button primary" href="/bolo/">Explore Bolo <span aria-hidden="true">↗</span></a><a class="button" href="/bolo/#demo">Try the dictation demo</a></div>
+      <p>Don’t take my word for it. This prompt asks an AI assistant to check my claims against public sources.</p>
+      <div class="btns"><button class="btn btn-quiet" type="button" data-copy="./assets/verify.txt">Copy fact-check prompt</button></div>
     </div>
-    <img src="https://assets.anwar.bd/bolo/workspace.ea3573f0a58856ea.jpg" alt="Bolo’s demo showing a voice waveform and a transcribed meeting note" loading="lazy" width="565" height="469">
+    <div>
+      <p>For a role or a contract project, LinkedIn is the quickest way to reach me.</p>
+      <div class="btns">
+        <a class="btn" href="https://www.linkedin.com/in/anwaarulislaam/" ping="/events/contact">LinkedIn</a>
+        <a class="btn btn-quiet" href="https://bit.ly/anwar-whatsapp" ping="/events/contact">WhatsApp</a>
+        <a class="btn btn-quiet" href="https://github.com/anwarulislam">GitHub</a>
+      </div>
+    </div>
   </div>
+  <p id="copy-status" role="status" aria-live="polite"></p>
 </section>
-<section id="resume" class="resume" aria-labelledby="resume-title"><div class="wrap resume-inner"><div><p class="eyebrow">Résumé &amp; sources</p><h2 id="resume-title">Take the work with you.</h2><p>Download a résumé, copy a plain-text version, or use the source-checking prompt to review the public evidence.</p><a class="button primary" href="./assets/anwarul-islam-resume.pdf" download>Download résumé PDF</a></div>
-<div class="toolbox">
-<details class="tool"><summary>Markdown résumé <span aria-hidden="true">+</span></summary><div class="tool-body"><button type="button" data-copy="resume-text">Copy Markdown</button><textarea id="resume-text" readonly spellcheck="false" aria-label="Résumé Markdown" rows="10"># Anwarul Islam
-
-Senior Frontend Engineer
-
-Dhaka, Bangladesh
-
-[anwaarulislaam@gmail.com](mailto:anwaarulislaam@gmail.com) · [+8801815651830](tel:+8801815651830) · [anwar.bd](https://anwar.bd/) · [GitHub](https://github.com/anwarulislam) · [LinkedIn](https://www.linkedin.com/in/anwaarulislaam/)
-
-Senior Frontend Engineer with 8+ years of experience building creative tools, developer tools, and learning platforms. Built the node-based AI image and video workflow editor for ImagineArt (100M users) with NextJS, and React Flow. Unified workspace sync across web and desktop at Hoppscotch, an open-source API platform with 3M developers and 81K GitHub stars. Led 10 Minute School’s migration from WordPress to Angular for a platform serving 3M users. Built browser-based video editor OpenCut, built Nearo, an Android companion for macOS, and Ruler, a Raycast screen-measurement extension with 45K+ users, and more.
-
-## Professional Experience
-
-### [Hoppscotch](https://hoppscotch.com/) | Product Engineer | Mar 2022 – Present
-
-Full-time Remote · Consultant while at ImagineArt
-
-Open-source API platform used by 3M developers, with 81K GitHub stars.
-
-- Contributed to Hoppscotch Model Context Protocol (MCP) server, giving AI coding assistants access to 53 tools for API workflows, including running requests, validating responses, and managing collections.
-- Replaced separate web and desktop sync implementations with a shared GraphQL layer for collections, environments, request history, and settings.
-- Refactored the Vue and TypeScript real-time API client to separate connection and message handling from the interface across four protocols: WebSocket, SSE, Socket.IO, and MQTT.
-- Built a modern GraphQL query and operation explorer and query builder.
-- Built the multi-tab API workspace and revamped the GraphQL editor so developers could explore schemas, construct queries, and switch between requests.
-- Implemented client and server components for the mock-server launch, including example responses and reusable mock URLs for testing against simulated endpoints.
-
-### [ImagineArt](https://www.imagine.art/workflow) | Senior Frontend Engineer (Full-time remote) | Jul 2025 – Sep 2026
-
-Generative AI platform serving 100M users.
-
-- Built AI Workflows, a highly interdependent node-based editor that lets creators connect AI image and video generation steps on one canvas, using React, Next.js, TypeScript, and React Flow.
-- Implemented an AI custom character builder, voice clone generator, utility nodes, brand kit moodboards, and much more.
-- Built generative AI and media-editing nodes, including AI relighting, resizing, and multi-angle generation, alongside interactive cropping, levels adjustment, video trimming, and frame extraction.
-- Made loading 100s of nodes on the canvas instant, even in a collaborative environment.
-- Built a keyboard-first command palette with fuzzy search so creators could find and insert nodes and presets without leaving the canvas.
-
-### [10 Minute School](https://10minuteschool.com/) | Software Engineer (Dhaka, Bangladesh) | Apr 2018 – Mar 2022
-
-EdTech Pioneer in Bangladesh with 3M students
-
-- Progressed from back-end development intern to software engineer and led the migration from WordPress to a modular Angular progressive web app with lazy-loaded routes.
-- Built live streaming services at scale to serve 100,000 students.
-- Built server-rendered learning pages with Angular Universal and Next.js for a platform serving 3M users.
-- Built interactive SmartBooks, live-class comments, and a Node.js and Puppeteer service that generated personalized PDF course certificates.
-- Work experience with ReactJS, VueJS, and ElectronJS in various projects.
-
-## Projects
-
-### [Nearo](https://anwar.bd/nearo/) | Creator | Android companion for macOS
-
-- Built a native macOS app in Swift and SwiftUI that pairs with Android over Wi-Fi. Users can reply to SMS from their Mac, browse phone storage in Finder, and control their phone with the Mac’s keyboard and trackpad.
-
-### [OpenCut](https://opencut.app/) | Contributor | Browser video editor
-
-- Ranked third on the official contributor roster with 53 contributions. The OpenCut repo has 99.3K GitHub stars.
-- Built timeline snapping and ripple editing in React and TypeScript; both merged into staging. Track-label scroll sync and timeline resizing merged into main.
-
-### [Raycast](https://www.raycast.com/anwarulislam) | Extension Creator and Contributor | macOS
-
-- Built Ruler, a screen-measurement tool with a magnifier and Swift/AppKit overlay invoked from React and TypeScript (45K+ extension installs).
-- Added a selected-text action to Google Gemini (90K+ installs) and an opt-in clipboard setting with native temporary-file capture to ScreenOCR (66K+ installs).
-- Co-developed a Swift and TypeScript command that extracts a palette from a selected image in Color Picker (656K+ installs).
-
-### [Bolo](https://anwar.bd/bolo/) | Creator | Cross-platform voice dictation
-
-- Built a push-to-talk dictation app in Rust for macOS, Windows, and Linux. A keyboard shortcut records speech for transcription through ChatGPT. The app inserts editable text at the cursor or copies it to the clipboard on Wayland.
-
-### [Flameshot](https://github.com/flameshot-org/flameshot) | Contributor | Cross-platform screenshot tool
-
-- Contributed to Flameshot codebase in C++/Qt settings window | 31.7K GitHub stars
-
-## Experience
-
-### [10 Minute School](https://10minuteschool.com/) | Frontend Engineering Consultant | Mar 2022 – May 2024
-
-- Continued as a frontend consultant after the full-time role, advising engineers on rendering performance, application architecture, and component reuse.
-
-### [Codementor](https://www.codementor.io/@anwarulislam) | Technical Mentor | Jul 2023 – Dec 2024
-
-- I have mentored over 300+ developers with 5-star reviews, providing expert guidance and support to individuals seeking help with coding and web projects.
-
-### [Banglalink](https://www.banglalink.net/en) | Contract Web Development | Feb 2023 – May 2023
-
-- Developed the public website for Banglalink, one of Bangladesh’s largest mobile network operators.
-
-## Technical Skills
-
-**Programming Languages**
-
-TypeScript, JavaScript, PHP, Swift, Rust, Python, CSS, HTML
-
-**Frameworks &amp; Libraries**
-
-React, Next.js, React Flow, Vue, Angular, Zustand, Redux, RxJS, TanStack Query, Zod, Tailwind CSS, shadcn/ui, Material UI, Angular Universal, Nuxt, Vue Router, NgRx, Express, NestJS
-
-**Testing and APIs**
-
-Vitest, Jest, GraphQL, REST, WebSocket, SSE, Socket.IO, MQTT, Node.js, Playwright, Cypress, Storybook, OpenAPI, Model Context Protocol (MCP), tRPC
-</textarea><a href="./assets/resume.md" download>Download .md</a></div></details>
-<details class="tool"><summary>AI fact-check prompt <span aria-hidden="true">+</span></summary><div class="tool-body"><button type="button" data-copy="prompt-text">Copy verification prompt</button><textarea id="prompt-text" readonly spellcheck="false" aria-label="AI fact-check prompt" rows="10">Fact-check the public portfolio of Anwarul Islam (GitHub: anwarulislam). Use only publicly accessible sources. Read the sources yourself, link each finding to its source, and give a short table: claim | supported, partly supported, or not independently verifiable | evidence. If a source is unavailable, say so. Do not infer identity from a similar-looking name.
-
-1. Hoppscotch: check the author, merged status, and scope of workspace sync (#6334), real-time refactor (#2228), and authentication helper tests (#5211).
-https://github.com/hoppscotch/hoppscotch/pull/6334
-https://github.com/hoppscotch/hoppscotch/pull/2228
-https://github.com/hoppscotch/hoppscotch/pull/5211
-
-The résumé also lists a contribution to the Hoppscotch MCP server. Check the documented tools and profiles separately from individual authorship; an official tool count does not prove who implemented the tools. Look for public commit or pull request evidence before attributing that work.
-https://github.com/hoppscotch/hoppscotch-mcp-server
-
-2. ImagineArt: check what the public Workflows product page shows. Anwarul describes working on that editor, including editing controls, AI media nodes, and a keyboard-first command palette. Treat usage and performance figures as résumé claims unless a dated primary source corroborates them. Evaluate product features separately from individual authorship. A product page alone does not prove who implemented a feature.
-https://www.imagine.art/workflow
-
-3. OpenCut: check authorship, merged status, and target branch for timeline snapping (#266), ripple editing (#279), and track-label scroll sync/timeline resizing (#188). Check what the contributor roster actually counts.
-https://github.com/OpenCut-app/OpenCut/pull/266
-https://github.com/OpenCut-app/OpenCut/pull/279
-https://github.com/OpenCut-app/OpenCut/pull/188
-https://opencut.app/contributors
-
-4. Raycast and Flameshot: distinguish author from contributor in the Raycast Store, and check the scope and merge status of the Flameshot change.
-https://www.raycast.com/anwarulislam/ruler
-https://www.raycast.com/EvanZhouDev/raycast-gemini
-https://www.raycast.com/huzef44/screenocr
-https://www.raycast.com/thomas/color-picker
-https://github.com/flameshot-org/flameshot/pull/3655
-https://github.com/flameshot-org/flameshot/releases/tag/v13.0.rc1
-
-If you report counts, give the date checked. Repository stars, extension installs, and project contributor counts are different metrics; none shows personal impact, unique users, or performance gains. Do not verify private employment dates, guess at missing details, or contact anyone.
-</textarea><a href="./assets/verify.txt" download>Download .txt</a></div></details>
-<p id="copy-status" role="status" aria-live="polite"></p>
-</div></div></section>
 </main>
-<footer class="wrap site-footer"><p>Anwarul Islam <span> / </span> Product Engineer</p><div><a href="https://github.com/anwarulislam">GitHub</a><a href="https://www.linkedin.com/in/anwaarulislaam/" ping="/events/contact">LinkedIn</a><a href="#top">Back to top ↑</a></div></footer>
-</body></html>
+
+<aside class="dock" id="dock" data-open aria-label="Career timeline">
+  <div class="dock-bar">
+    <time id="dock-date"></time><span id="dock-now"></span>
+    <span class="dock-hint">Drag the playhead, or scroll to rewind</span>
+    <button type="button" id="dock-fit" aria-pressed="false">Show all years</button>
+  </div>
+  <div class="lanes" id="lanes">
+    <canvas id="ticks" aria-hidden="true"></canvas>
+    <div class="snap" id="snap" aria-hidden="true"><span></span></div>
+    <div class="playhead" id="playhead" role="slider" tabindex="0" aria-label="Playhead. Arrow keys move between projects." aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"></div>
+  </div>
+</aside>
+</body>
+</html>
