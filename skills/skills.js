@@ -40,7 +40,7 @@ function showDetail(autoplay = false) {
     const reel = document.createElement('div');
     reel.className = 'showreel';
     const note = document.createElement('p');
-    note.textContent = 'Ten original animated examples with a custom score. Each scene illustrates a technique from the collection.';
+    note.textContent = 'Ten edits in twenty seconds. Each skill links to the original Mixkit footage used in its scene.';
     reel.append(note);
     detail.append(reel);
   }
@@ -49,8 +49,8 @@ function showDetail(autoplay = false) {
   video.playsInline = true;
   video.preload = 'metadata';
   video.poster = card ? card.querySelector('img').src : 'media/frames.webp';
-  video.src = 'media/' + (card ? card.dataset.video : 'reel') + '.mp4';
-  video.setAttribute('aria-label', title + ' — illustrated example');
+  video.src = 'media/' + (card ? card.dataset.video : 'reel') + '.mp4?v=live1';
+  video.setAttribute('aria-label', title + ' — video example');
   detail.firstElementChild.prepend(video);
   dialog.showModal();
   dialog.scrollTop = 0;
