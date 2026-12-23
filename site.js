@@ -194,11 +194,16 @@ const Dock = (() => {
   }
 
   // The inverse, for dragging. Only the rewind counts, not the closing sections.
+  // Sections aren't strictly in date order, so a date belongs first to the
+  // section that covers it, and only then to a gap between two sections.
   function scrollFor(when) {
     const last = keys.findLastIndex(k => sections[k.i].id === 'school');
-    for (let i = 1; i <= last; i++) {
-      const a = keys[i - 1], b = keys[i];
-      if (when <= a.t && when >= b.t && a.t !== b.t) return lerp(a.s, b.s, (a.t - when) / (a.t - b.t));
+    for (const inside of [true, false]) {
+      for (let i = 1; i <= last; i++) {
+        const a = keys[i - 1], b = keys[i];
+        if (inside !== (a.i === b.i) || a.t === b.t) continue;
+        if (when <= a.t && when >= b.t) return lerp(a.s, b.s, (a.t - when) / (a.t - b.t));
+      }
     }
     return when >= NOW ? 0 : keys[last].s;
   }
